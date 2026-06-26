@@ -38,3 +38,7 @@ This paper examines the transition from classical cryptography to post-quantum c
 ## License
 
 This work is shared for educational and research purposes.
+
+## Citation
+
+If you wish to cite this work, please reference the research paper available in this repository.
