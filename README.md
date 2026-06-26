@@ -17,10 +17,9 @@ This research paper investigates practical transition strategies for adopting Po
 - Cloud and IoT deployment challenges
 - Crypto-agility and phased migration
 
-## Authors
+## Author
 
-- Muhammad Samaan
-- Nehan Shah
+Nehan Shah
 
 ## Abstract
 
